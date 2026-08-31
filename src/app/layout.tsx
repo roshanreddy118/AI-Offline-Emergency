@@ -6,6 +6,10 @@ export const metadata: Metadata = {
   title: "Emergency Pack",
   description: "Offline-first emergency preparedness for remote trips.",
   manifest: "/manifest.webmanifest",
+  icons: {
+    icon: "/icons/icon-192.png",
+    apple: "/icons/apple-touch-icon.png",
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
